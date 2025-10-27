@@ -1,0 +1,73 @@
+----------------------------------------------------------------------------------------------------------------------------[DOCS]
+
+Load Modules
+https://docs.blender.org/api/current/bpy.utils.html#bpy.utils.modules_from_path
+
+Execute Module
+https://docs.blender.org/api/current/bpy.utils.html#bpy.utils.execfile
+
+----------------------------------------------------------------------------------------------------------------------------[GRAPH]
+
+Tree
+    Set a Fake User for the node tree so that it doesnt purge
+
+Node Process Operator
+    Props to display the ops category and the ops category operators
+    Menu to select
+    Props to store the operator properties as strings
+    Display props in the node
+
+Node Process Shader Draw
+    Props for type, region, and draw_type
+
+----------------------------------------------------------------------------------------------------------------------------[OPS]
+
+Text Editor
+    R&D
+        Test shader based buttons
+    Function Picker
+        Draw a side panel with function
+        Clicking them sets the cursor or inserts function name to call
+    Info Display
+        When hovering over a function, show its signature and doc string
+    Input Variabls Display
+        If the script is in the node tree than show ghosted code for getting the Variabls from the dictionary
+        Maybe even draw a line to the Variabls dictionary and show the keys and values
+    Live Compile
+        Draw a red border around code throwing exceptions
+    Minimap
+        Along the side draw the text
+    Auto Complete
+        Draw a faint line to a pick box window
+        Shift + Right arrow to jump into the window
+    Highlight Similar Selected
+        When selection is made, show a variable count of the same thing and Highlight them
+        Maybe draw an arrow to jump to
+
+----------------------------------------------------------------------------------------------------------------------------[INTERFACE]
+
+Text Panel
+    Library
+        Info button to display signature and doc string
+    Docs
+        HTTP operator to load python docs / blender api docs / blender git hub and so on
+
+----------------------------------------------------------------------------------------------------------------------------[UTILS]
+
+Graphics
+    Text
+        Dims Info | Fitted | Color Formatter | Draw
+    Shader 2D
+        Points | Lines | Tris
+        Rectangle Lines | Rectangle Background | Circle Lines | Circle Background
+    Shader 3D
+        Points | Lines | Tris
+        Rectangle Lines | Rectangle Background | Circle Lines | Circle Background
+        Vector Arrow | Wire Box | Solid Box | Matrix Transform | Plane Transform
+
+Screen
+    Screen Factor Scale
+    Area Dimensions
+
+Labels
+    Add to the Text Editor
